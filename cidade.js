@@ -111,7 +111,7 @@
   function usar(x) {
     campo.value = x; var f = document.getElementById('pedido'), r = f.getBoundingClientRect();
     if (r.top < 70 || r.bottom > innerHeight) f.scrollIntoView({ behavior: calmo ? 'auto' : 'smooth', block: 'center' });
-    f.querySelector('.btn').focus({ preventScroll: true });
+    document.getElementById('cnpj').focus({ preventScroll: true });
     if (!calmo && campo.animate) campo.animate([{ backgroundColor: '#f7df9b' }, { backgroundColor: '#fff' }], { duration: 1100, easing: 'ease-out' });
   }
   var arrasta = null;

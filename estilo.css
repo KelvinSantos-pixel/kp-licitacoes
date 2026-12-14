@@ -138,3 +138,6 @@ footer a{color:#fff}footer p+p{margin-top:8px}
 .caminho ul{margin:18px 0 24px;padding-left:1.2em}.caminho li{margin-bottom:8px}
 .preco2{font:800 2.1rem/1.1 var(--titulo);letter-spacing:-.03em;margin-top:auto}.caminho .preco2{color:var(--tinta);margin-top:auto}.preco2 span{font:400 1rem var(--texto);letter-spacing:0;color:var(--apoio)}
 .caminho .mais{margin:8px 0 22px;color:var(--apoio)}.caminho .btn{margin-top:0}
+.modos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:26px 0 34px}.modos>div{border-top:4px solid var(--verde);padding-top:14px}.modos p{margin-top:8px}
+.btn{text-align:center}.valor .vaz{margin-top:12px;border-color:#fff;color:#fff}
+@media(max-width:640px){.modos{grid-template-columns:minmax(0,1fr);gap:20px}}

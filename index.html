@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://kelvinsantos-pixel.github.io/kp-licitacoes/"><meta property="og:image" content="https://kelvinsantos-pixel.github.io/kp-licitacoes/previa.png">
 <link rel="canonical" href="https://kelvinsantos-pixel.github.io/kp-licitacoes/">
 <link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="preload" href="fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css"><script src="cidade.js" defer></script><script src="movimento.js" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -27,14 +27,16 @@
 <button class="btn pri">Ver os preços que ganharam, grátis</button>
 <p class="nota">Você recebe até 3 preços vencedores do seu produto ou serviço e até 3 compras abertas. Abre o seu WhatsApp. Resposta em até 1 dia útil, um pedido por empresa.</p>
 <noscript><p class="nota">Sem JavaScript, escreva para (31) 98917-6050.</p></noscript></form></div>
-<aside class="ficha" aria-label="Exemplo real de preços vencedores"><p class="aviso"><span>Por quanto ganharam</span><span>Dados públicos reais</span></p>
-<h2>Água sanitária, 1 litro, em Minas Gerais</h2>
-<table class="ganhou"><thead><tr><th scope="col">Cidade</th><th scope="col">Órgão estimou</th><th scope="col">Ganhou por</th></tr></thead><tbody><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18116137000171/2026/173" rel="noopener">Cordisburgo</a><small>1.797 unidades</small></th><td>R$&nbsp;5,41</td><td><b>R$&nbsp;2,47</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18363929000140/2026/120" rel="noopener">Brumadinho</a><small>17.920 unidades</small></th><td>R$&nbsp;3,03</td><td><b>R$&nbsp;1,99</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18409219000104/2026/61" rel="noopener">Santa Maria do Suaçuí</a><small>3.000 unidades</small></th><td>R$&nbsp;4,74</td><td><b>R$&nbsp;3,54</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/25641200000154/2026/154" rel="noopener">Três Corações</a><small>500 unidades</small></th><td>R$&nbsp;2,10</td><td><b>R$&nbsp;2,09</b></td></tr></tbody></table>
-<p class="parecer">Em uma cidade o preço caiu mais da metade. Em outra, um centavo. Por isso olhamos antes de montar a sua proposta.</p><p class="nota">Resultados de novembro e dezembro de 2026. Toque na cidade para abrir a compra no portal oficial.</p></aside></div></section>
+<div class="cidade" id="cidade" hidden><p class="cid-titulo">Toque na cidade e veja o que cada lugar compra</p><div class="cena"><canvas aria-hidden="true"></canvas><div class="marcas" role="group" aria-label="Lugares da cidade"></div></div><div class="compra" aria-live="polite"></div><p class="cid-nota">Cidade ilustrativa. Arraste para girar. <button type="button" class="pausa">Pausar</button></p></div></div></section>
 
 <section class="numeros" aria-label="Quem ganha"><div class="larg"><ul>
 <li><b>53 de 69</b>vencedoras que conferimos são micro ou pequenas</li><li><b>15.597</b>licitações abertas no Brasil</li><li><b>4.968</b>órgãos públicos comprando</li></ul>
 <small>Vencedoras: 58 compras de água sanitária e papel A4 em Minas Gerais, resultados de 2026, porte informado no portal. Abertas: pregões eletrônicos e dispensas com prazo a partir de 15/12/2026. Fonte: <a href="https://pncp.gov.br" rel="noopener">Portal Nacional de Contratações Públicas (PNCP)</a>, consultado em 13 e 14/12/2026.</small></div></section>
+
+<section class="prova" id="ganharam"><div class="larg"><div><h2>Antes do seu preço, veja por quanto ganharam</h2><p class="sub">O resultado de muitas compras é público. Aqui, o mesmo produto em quatro cidades: o valor que o órgão estimou e o valor que venceu.</p><a class="btn sec" href="#pedido">Ver os do meu produto, grátis</a></div><div class="pilha"><div class="papeis" aria-hidden="true"><span class="papel"></span><span class="papel"></span><span class="papel"></span></div><aside class="ficha" aria-label="Exemplo real de preços vencedores"><p class="aviso"><span>Por quanto ganharam</span><span>Dados públicos reais</span></p>
+<h2>Água sanitária, 1 litro, em Minas Gerais</h2>
+<table class="ganhou"><thead><tr><th scope="col">Cidade</th><th scope="col">Órgão estimou</th><th scope="col">Ganhou por</th></tr></thead><tbody><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18116137000171/2026/173" rel="noopener">Cordisburgo</a><small>1.797 unidades</small></th><td>R$&nbsp;5,41</td><td><b>R$&nbsp;2,47</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18363929000140/2026/120" rel="noopener">Brumadinho</a><small>17.920 unidades</small></th><td>R$&nbsp;3,03</td><td><b>R$&nbsp;1,99</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/18409219000104/2026/61" rel="noopener">Santa Maria do Suaçuí</a><small>3.000 unidades</small></th><td>R$&nbsp;4,74</td><td><b>R$&nbsp;3,54</b></td></tr><tr><th scope="row"><a href="https://pncp.gov.br/app/editais/25641200000154/2026/154" rel="noopener">Três Corações</a><small>500 unidades</small></th><td>R$&nbsp;2,10</td><td><b>R$&nbsp;2,09</b></td></tr></tbody></table>
+<p class="parecer">Em uma cidade o preço caiu mais da metade. Em outra, um centavo. Por isso olhamos antes de montar a sua proposta.</p><p class="nota">Resultados de novembro e dezembro de 2026. Toque na cidade para abrir a compra no portal oficial.</p></aside></div></div></section>
 
 <section class="carrossel" id="comecar"><div class="larg car-topo"><div><h2>Escolha por onde começar</h2><p class="sub">Arraste para ver os preços. Pode começar de graça.</p></div><div class="car-nav"><button type="button" data-passo="-1" aria-label="Cartão anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-pausa hidden>Pausar</button><button type="button" data-passo="1" aria-label="Próximo cartão"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div>
 <div class="trilho" role="region" aria-label="Serviços e preços" tabindex="0">
@@ -115,7 +117,7 @@ document.getElementById('pedido').addEventListener('submit', function (e) {
   var andar = function (d) {
     var base = desliza ? desliza.para : pos, w = passo();
     var para = (d > 0 ? Math.floor(base / w + .05) + 1 : Math.ceil(base / w - .05) - 1) * w;
-    if (calmo) { pos = para; por(); } else desliza = { de: pos, para: para, t0: agora() };
+    if (calmo) { pos = para; por(); } else { desliza = { de: pos, para: para, t0: agora() }; acordar(); }
     ate = agora() + 5000;
   };
   sec.querySelectorAll('[data-passo]').forEach(function (b) { b.addEventListener('click', function () { andar(+b.dataset.passo); }); });
@@ -137,9 +139,12 @@ document.getElementById('pedido').addEventListener('submit', function (e) {
   }); });
   t.addEventListener('dragstart', function (e) { e.preventDefault(); });
   t.addEventListener('click', function (e) { if (agora() < semClique) { e.preventDefault(); e.stopPropagation(); } }, true);
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vendo = es[es.length - 1].isIntersecting; }, { threshold: .15 }).observe(t);
-  requestAnimationFrame(function quadro(h) {
-    var dt = Math.min(.05, (h - antes) / 1000); antes = h;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vendo = es[es.length - 1].isIntersecting; acordar(); }, { threshold: .15 }).observe(t);
+  var rodando = false;
+  function acordar() { if (!rodando) { rodando = true; antes = agora(); requestAnimationFrame(quadro); } }
+  function quadro(h) {
+    if (!vendo && !desliza && !puxa) { rodando = false; return; } /* fora da tela nao gasta nada */
+    var dt = Math.max(0, Math.min(.05, (h - antes) / 1000)); antes = h;
     if (!puxa && !desliza && Math.abs(t.scrollLeft - posto) > 2) {
       pos = posto = t.scrollLeft;
       if (ate !== Infinity) { if (pos >= volta()) por(); ate = Math.max(ate, agora() + 1200); }
@@ -149,7 +154,7 @@ document.getElementById('pedido').addEventListener('submit', function (e) {
       pos = desliza.de + (desliza.para - desliza.de) * (1 - Math.pow(1 - k, 3)); por(); if (k >= 1) desliza = null;
     } else if (vendo && !parado && !rato && !puxa && agora() > ate && !t.matches(':focus-within')) { pos += 38 * dt; por(); }
     requestAnimationFrame(quadro);
-  });
+  }
 })();
 </script>
 </body></html>

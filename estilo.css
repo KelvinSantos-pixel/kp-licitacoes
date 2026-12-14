@@ -1,6 +1,6 @@
 @font-face{font-family:"Sora";src:url("fontes/sora.woff2") format("woff2");font-weight:100 800;font-display:swap}
-@font-face{font-family:"Instrument Sans";src:url("fontes/InstrumentSans-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"Instrument Sans";src:url("fontes/InstrumentSans-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("fontes/InstrumentSans-Regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("fontes/InstrumentSans-Bold.woff") format("woff");font-weight:700;font-display:swap}
 :root{--verde:#14603f;--fundo-verde:#0f4d32;--verde-luz:#1c6e4a;--escuro:#05301a;--amarelo:#f2cc5b;--amarelo-luz:#f7df9b;--creme:#fdf7e4;--azul:#012f7b;--papel:#fff;--claro:#f1f7f1;--tinta:#10261a;--apoio:#46584c;--linha:#d3e0d5;
 --titulo:"Sora","Segoe UI",system-ui,sans-serif;--texto:"Instrument Sans","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -162,3 +162,28 @@ footer a{color:#fff}footer p+p{margin-top:8px}
 .folha .selo{display:inline-block;margin-top:12px;border-radius:6px;padding:4px 12px}
 @media(max-width:760px){.folha-partes{grid-template-columns:minmax(0,1fr)}.folha-partes>div{padding:22px 20px}.folha-topo{padding:14px 20px}}
 .luz{color:var(--amarelo-luz)}
+
+/* movimento e profundidade (ver movimento.js); sem JavaScript tudo aparece pronto */
+.pilha{position:relative;perspective:1300px;transform-style:preserve-3d;min-width:0}.pilha .ficha{position:relative;backface-visibility:hidden}
+.papeis{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}
+.papel{position:absolute;inset:14px 0;border-radius:16px;box-shadow:0 18px 34px -18px rgba(5,48,26,.6)}
+.papel:nth-child(1){background:#dfeee3;transform:translate3d(-26px,8px,-30px) rotateZ(-5deg)}.papel:nth-child(2){background:var(--creme);transform:translate3d(28px,-4px,-60px) rotateZ(5.5deg)}.papel:nth-child(3){background:var(--amarelo);transform:translate3d(-6px,30px,-90px) rotateZ(-10deg)}
+#exemplo{overflow:hidden;overflow:clip}.folha{perspective:1400px}.folha-partes{transform-style:preserve-3d}
+.folha.solta{overflow:visible;background:transparent;border-color:transparent}.folha.solta .folha-topo{border-radius:14px 14px 0 0}.folha.solta .folha-partes{background:transparent}.folha.solta .folha-partes>div{border-radius:12px;box-shadow:0 26px 44px -22px rgba(5,48,26,.45);will-change:transform}
+@media(max-width:900px){.papel:nth-child(1){transform:translate3d(-8px,6px,-20px) rotateZ(-2.5deg)}.papel:nth-child(2){transform:translate3d(8px,-4px,-40px) rotateZ(2.5deg)}.papel:nth-child(3){transform:translate3d(0,16px,-60px) rotateZ(-4deg)}}
+
+/* minicidade da abertura (cidade.js) */
+.cidade{min-width:0}.cidade[hidden]{display:none}.cid-titulo{text-wrap:balance;font:700 1.15rem/1.3 var(--titulo);text-align:center}
+.cena{position:relative;margin:6px 0 4px}.cena canvas{display:block;width:100%;aspect-ratio:16/11.4;cursor:grab;touch-action:pan-y}.cena canvas:active{cursor:grabbing}
+.marcas button{position:absolute;left:0;top:0;min-height:36px;padding:5px 13px;border-radius:8px;border:1.5px solid rgba(247,223,155,.75);background:rgba(5,48,26,.86);color:#fff;font:700 .92rem/1.2 var(--texto);cursor:pointer;white-space:nowrap}
+.marcas button[aria-pressed=true]{background:var(--amarelo);border-color:var(--amarelo);color:var(--escuro)}
+.compra{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;min-height:88px;align-content:flex-start}.compra p{flex:1 0 100%;text-align:center;font-size:1rem}
+.compra button{min-height:44px;padding:8px 16px;border-radius:10px;border:0;background:#fff;color:var(--escuro);font:700 .98rem/1.2 var(--texto);cursor:pointer;transition:transform .15s cubic-bezier(.23,1,.32,1)}.compra button:active{transform:scale(.97)}
+.cid-nota{text-align:center;font-size:.9rem;color:#d5e6da;margin-top:12px}.pausa{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 6px}
+.hero::before{display:none}
+@media(min-width:901px){.hero .larg{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:36px}}
+.prova .larg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}.prova .btn{margin-top:26px}.prova{overflow:hidden;overflow:clip}.prova .ficha{border:1.5px solid var(--linha)}
+@media(hover:hover) and (pointer:fine){.marcas button:hover{border-color:#fff}.compra button:hover{background:var(--amarelo-luz)}}
+@media(max-width:900px){.prova .larg{grid-template-columns:minmax(0,1fr);gap:44px}}
+@media(max-width:640px){.marcas button{font-size:.86rem;padding:5px 10px}}
+@media(max-width:340px){header .btn{padding:8px 12px}header .larg{gap:8px}}

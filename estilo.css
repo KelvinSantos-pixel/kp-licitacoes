@@ -141,3 +141,16 @@ footer a{color:#fff}footer p+p{margin-top:8px}
 .modos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:26px 0 34px}.modos>div{border-top:4px solid var(--verde);padding-top:14px}.modos p{margin-top:8px}
 .btn{text-align:center}.valor .vaz{margin-top:12px;border-color:#fff;color:#fff}
 @media(max-width:640px){.modos{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+.carrossel{overflow:hidden}.car-topo{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.car-nav{display:flex;gap:8px}.car-nav button{min-width:48px;height:48px;border-radius:10px;border:2px solid var(--verde);background:#fff;color:var(--verde);font:700 .98rem var(--titulo);cursor:pointer;padding:0 12px;display:grid;place-items:center}.car-nav button[hidden]{display:none}.car-nav [data-pausa]{min-width:122px}
+.car-nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.car-nav [data-passo="1"] svg{transform:scaleX(-1)}
+.trilho{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;padding:6px 20px 12px;cursor:grab;overscroll-behavior-x:contain}.trilho::-webkit-scrollbar{display:none}.trilho:focus-visible{outline-offset:-3px}.trilho.puxando{cursor:grabbing;user-select:none}.trilho.puxando a{pointer-events:none}
+.cartao{flex:0 0 310px;display:flex;flex-direction:column;background:var(--claro);border:1.5px solid var(--linha);border-radius:16px;padding:24px}
+.cartao h3{font-size:1.4rem}.cartao .fita{align-self:flex-start;background:#fff;color:var(--fundo-verde);border:1.5px solid var(--linha);border-radius:6px;font-weight:700;font-size:.88rem;padding:2px 10px;margin-bottom:12px}
+.cartao .fr{color:var(--apoio);font-size:1rem;line-height:1.45;margin-top:8px}.cartao .de{margin-top:auto;padding-top:16px;font-size:.92rem;line-height:1.2;color:var(--apoio)}
+.cartao .pr{font:800 2.3rem/1.15 var(--titulo);letter-spacing:-.035em}.cartao .pr small{font:400 1rem var(--texto);letter-spacing:0}
+.cartao .linha2{font-size:.97rem;line-height:1.45;margin:6px 0 18px}.cartao .btn{width:100%}.cartao .det{align-self:center;padding:13px 10px 0;font-weight:700}
+.cartao.topo{background:var(--escuro);border-color:var(--escuro);color:#fff}.cartao.topo .fr,.cartao.topo .de{color:#d5e6da}.cartao.topo .det{color:#fff}
+@media(max-width:640px){.cartao{flex-basis:min(80vw,310px);padding:20px}.trilho{gap:12px}.car-nav{width:100%}.car-nav [data-pausa]{flex:1}}
+@media(hover:hover) and (pointer:fine){.car-nav button:hover{background:var(--claro)}}

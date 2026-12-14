@@ -127,3 +127,14 @@ footer a{color:#fff}footer p+p{margin-top:8px}
 .raio .sub{margin-top:20px}
 .valor h3{margin-bottom:14px}
 .compl{margin-top:64px;font-size:1.5rem}.compl+.tabela{margin-top:18px}
+.ganhou{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+.ganhou th,.ganhou td{padding:10px 0 10px 10px;border-bottom:1px solid var(--linha);text-align:right;vertical-align:top;font-size:1rem}
+.ganhou tr>:first-child{text-align:left;padding-left:0}.ganhou thead th{font-size:.9rem;color:var(--apoio);font-weight:400}
+.ganhou small{display:block;font-weight:400;color:var(--apoio);font-size:.88rem}
+.ganhou td{white-space:nowrap;color:var(--apoio)}.ganhou td b{color:var(--fundo-verde);font:800 1.15rem/1.3 var(--titulo)}
+.partes{margin:20px 0 0;display:grid;grid-template-columns:1fr auto;gap:10px 16px;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
+.partes dd{margin:0;font-weight:700;white-space:nowrap}.valor a:not(.btn){color:#fff}.valor .menor{margin-top:16px}
+.caminho .quando{margin:0 0 8px;color:var(--fundo-verde);font-weight:700}.caminho h3{font-size:1.6rem}
+.caminho ul{margin:18px 0 24px;padding-left:1.2em}.caminho li{margin-bottom:8px}
+.preco2{font:800 2.1rem/1.1 var(--titulo);letter-spacing:-.03em;margin-top:auto}.caminho .preco2{color:var(--tinta);margin-top:auto}.preco2 span{font:400 1rem var(--texto);letter-spacing:0;color:var(--apoio)}
+.caminho .mais{margin:8px 0 22px;color:var(--apoio)}.caminho .btn{margin-top:0}

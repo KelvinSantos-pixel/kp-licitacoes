@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 174" role="img" aria-label="K&amp;P Licitações">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3e0d5"/></linearGradient>
+    <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="240" y1="390" x2="640" y2="140"><stop offset="0" stop-color="#f2cc5b"/><stop offset="1" stop-color="#f7df9b"/></linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="260" y1="390" x2="650" y2="610"><stop offset="0" stop-color="#d4a63a"/><stop offset="1" stop-color="#f2cc5b"/></linearGradient>
+  </defs>
+  <g transform="scale(0.24857)">
+  <rect width="700" height="700" rx="150" fill="#14603f"/>
+  <g transform="translate(-20 4) scale(1.05)">
+  <path fill="url(#w)" d="M342 48L385 89L95 362L52 321V311Z"/>
+  <path fill="url(#w)" d="M397 101L432 135L143 405L108 374Z"/>
+  <path fill="url(#c)" d="M497 137H647V190L631 206L451 375H231Z"/>
+  <path fill="url(#b)" d="M231 391H451L647 573V605H451L437 591Z"/>
+  <path fill="none" stroke="#fdf7e4" stroke-width="5" d="M248 371L499 140H643"/>
+  <path fill="#14603f" d="M253 345L291 383L253 421L215 383Z"/>
+  <path fill="#f7df9b" d="M253 362L274 383L253 404L232 383Z"/>
+  </g>
+  </g>
+  <g transform="translate(214 5)">
+  <defs><linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c6e4a"/><stop offset="1" stop-color="#14603f"/></linearGradient></defs>
+  <g fill="#10261a">
+    <path d="M0 9L9 0H24V100H0Z"/>
+    <path d="M27 50L72 0H104L59 50L104 100H72Z"/>
+    <path fill-rule="evenodd" d="M230 0H295L314 19V48L295 67H254V100H230ZM254 20V47H285L290 42V25L285 20Z"/>
+  </g>
+  <clipPath id="k"><rect x="100" y="0" width="130" height="100"/></clipPath>
+  <path clip-path="url(#k)" fill="none" stroke="url(#e)" stroke-width="20" stroke-miterlimit="2" d="M214 111L142 37V19L153 10H172L183 19V33L131 66L127 72V80L140 90H165L182 78L196 60V47"/>
+  <g transform="translate(3.5 124)" fill="none" stroke="#10261a" stroke-width="7" stroke-linecap="square" stroke-miterlimit="2">
+      <path transform="translate(0 0)" d="M0 0V32H16"/>
+      <path transform="translate(33.1 0)" d="M0 0V32"/>
+      <path transform="translate(50.2 0)" d="M19 0H7L0 7V25L7 32H19"/>
+      <path transform="translate(86.3 0)" d="M0 0V32"/>
+      <path transform="translate(103.4 0)" d="M0 0H19M9.5 0V32"/>
+      <path transform="translate(139.5 0)" d="M0 32V7L7 0H15L22 7V32M0 19H22"/>
+      <path transform="translate(178.6 0)" d="M19 0H7L0 7V25L7 32H19M11 32V37H5"/>
+      <path transform="translate(214.7 0)" d="M7 0H15L22 7V25L15 32H7L0 25V7ZM3 -8L7 -10L15 -7L19 -9"/>
+      <path transform="translate(253.8 0)" d="M17 0H0V32H17M0 16H13"/>
+      <path transform="translate(287.9 0)" d="M19 0H6L0 6V10L6 16H13L19 22V26L13 32H0"/>
+  </g>
+  </g>
+</svg>

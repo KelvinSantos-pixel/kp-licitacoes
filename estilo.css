@@ -185,9 +185,10 @@ footer a{color:#fff}footer p+p{margin-top:8px}
 .aviso{margin-top:14px;background:var(--creme);border-radius:10px;padding:10px 14px;font-size:1rem;line-height:1.4}
 .caminhos.tres{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.caminhos.tres{grid-template-columns:minmax(0,1fr)}}
-/* produto unico: Completao */
-.tudo .caminho ul{margin-bottom:0}
+/* Mapa e Radar, por edital */
 .fora{margin-top:22px;background:var(--creme);border-radius:16px;padding:26px 30px}.fora p{margin-top:10px;max-width:80ch}
-.unico{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.unico ul{margin:22px 0 0;padding-left:1.2em}.unico li{margin-bottom:8px}.unico li::marker{color:var(--verde)}
-@media(max-width:900px){.unico{grid-template-columns:minmax(0,1fr);gap:34px}}
-@media(max-width:640px){.fora{padding:22px 20px}}
+.compara{width:100%;border-collapse:collapse;margin-top:34px}.compara th,.compara td{padding:15px 12px;border-bottom:1px solid var(--linha);text-align:center;vertical-align:middle}.compara tr>:first-child{text-align:left;padding-left:0}
+.compara thead th{border-bottom:2px solid var(--verde);font:700 1.15rem/1.3 var(--titulo);vertical-align:bottom}.compara thead b{display:block;font-size:1.5rem;font-weight:800;color:var(--fundo-verde);white-space:nowrap}
+.compara tbody th{font-weight:400}.compara td{font-weight:700;color:var(--fundo-verde);width:22%}.compara .nao{font-weight:400;color:var(--apoio)}
+.escolha{display:flex;justify-content:space-between;align-items:center;gap:24px 40px;margin-top:28px}.escolha p{max-width:62ch}.escolha .btn{flex:none}
+@media(max-width:640px){.fora{padding:22px 20px}.compara th,.compara td{padding:13px 6px}.compara thead th{font-size:1rem}.compara thead b{font-size:1.15rem}.escolha{flex-direction:column;align-items:stretch}}
